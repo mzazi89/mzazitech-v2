@@ -1,0 +1,17 @@
+.env.local
+.env
+.env*.local
+node_modules/
+.next/
+out/
+dist/
+*.log
+.DS_Store
+
+# Crash dumps from failed builds must never enter the repo
+core
+core.*
+
+# Preview captures from the design pass
+preview/
+.vercel
